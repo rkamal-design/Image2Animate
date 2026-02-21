@@ -1,0 +1,5 @@
+{
+  "name": "Veo Animator",
+  "description": "Transform your images into cinematic videos using Google's Veo 3 model.",
+  "requestFramePermissions": []
+}
